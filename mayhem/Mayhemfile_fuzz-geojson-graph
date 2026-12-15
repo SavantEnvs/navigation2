@@ -1,0 +1,13 @@
+project: savantenvs/navigation2
+target: fuzz-geojson-graph
+
+cmds:
+  - cmd: /mayhem/fuzz_geojson_graph
+    libfuzzer: true
+    timeout: 5
+    env:
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "OFF"
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-geojson-graph/testsuite

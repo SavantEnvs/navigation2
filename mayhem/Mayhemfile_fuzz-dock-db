@@ -1,0 +1,13 @@
+project: savantenvs/navigation2
+target: fuzz-dock-db
+
+cmds:
+  - cmd: /mayhem/fuzz_dock_db
+    libfuzzer: true
+    timeout: 5
+    env:
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "OFF"
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-dock-db/testsuite

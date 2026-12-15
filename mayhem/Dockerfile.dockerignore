@@ -1,0 +1,4 @@
+# Used instead of the upstream .dockerignore (which drops .git/ and .github/): the commit image
+# must carry the full checkout, history included.
+mayhem/build/
+log/

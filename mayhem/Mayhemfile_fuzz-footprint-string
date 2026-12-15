@@ -1,0 +1,13 @@
+project: savantenvs/navigation2
+target: fuzz-footprint-string
+
+cmds:
+  - cmd: /mayhem/fuzz_footprint_string
+    libfuzzer: true
+    timeout: 5
+    env:
+      ROS_AUTOMATIC_DISCOVERY_RANGE: "OFF"
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-footprint-string/testsuite

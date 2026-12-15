@@ -1,0 +1,9 @@
+docks:
+  dock1:
+    type: "simple_charging_dock"
+    frame: map
+    pose: [0.3, 0.3, 0.0]
+  dock2:
+    type: "simple_charging_dock"
+    pose: [0.0, 0.0, 0.4]
+    id: "2"
